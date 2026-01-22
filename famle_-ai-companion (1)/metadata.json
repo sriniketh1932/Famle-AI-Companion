@@ -1,0 +1,8 @@
+{
+  "name": "Famle: AI Companion",
+  "description": "A mental health AI companion that chats like a supportive female friend and psychiatrist. It helps you track your mood, answer daily questions, and provides a safe space to talk.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
